@@ -7,15 +7,20 @@
     "type": "module",
     "scripts": {
         "test": "tsx demo.ts",
-        "test-yaml": "tsx demo-run-yaml.ts"
+        "test-yaml": "tsx demo-run-yaml.ts",
+        "test-cms": "tsx cms-user-management.ts",
+        "test-cms-fast": "tsx cms-user-management-fast.ts",
+        "test-login": "tsx cms-login.ts",
+        "test-login-fast": "tsx cms-login-fast.ts",
+        "test-login-optimized": "tsx cms-login-optimized.ts"
     },
     "author": "",
     "license": "MIT",
     "devDependencies": {
-        "@midscene/web": "latest",
-        "@playwright/test": "^1.54.1",
+        "@midscene/web": "^1.4.7",
+        "@playwright/test": "^1.58.2",
         "dotenv": "^16.4.5",
-        "playwright": "^1.54.1",
-        "tsx": "4.20.1"
+        "playwright": "^1.58.2",
+        "tsx": "^4.20.1"
     }
 }

@@ -3,5 +3,6 @@
     "pnpx",
     "QWEN",
     "vitest"
-  ]
+  ],
+  "kiroAgent.configureMCP": "Disabled"
 }

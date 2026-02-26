@@ -7,7 +7,7 @@ const sleep = (ms: number | undefined) => new Promise((r) => setTimeout(r, ms));
 Promise.resolve(
   (async () => {
     const browser = await chromium.launch({
-      headless: true, // 'true' means we can't see the browser window
+      headless: false, // 'true' means we can't see the browser window
       args: ['--no-sandbox', '--disable-setuid-sandbox'],
     });
 
